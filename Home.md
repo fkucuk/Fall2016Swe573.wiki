@@ -1,1 +1,3 @@
-Welcome to the Fall2016Swe573 wiki!
+Welcome to the Health Tracker wiki! (SWE573 Fall2016)
+
+
