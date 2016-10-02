@@ -38,8 +38,8 @@ An important consideration is to gain and keep the attention of the users so tha
 
 The system may be developed using Tomcat/Java or Tornado/Python.
 
-***
 
 [1]: https://ndb.nal.usda.gov/ndb/doc/
 [2]: http://www.nutristrategy.com/activitylist4.htm
 [3]: https://en.wikipedia.org/wiki/Body_mass_index
+
