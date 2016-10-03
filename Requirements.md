@@ -61,27 +61,41 @@ The system may be developed using Tomcat/Java or Tornado/Python.
 **3. Entering Consumed Food Information**
 
  3.1 User can enter the consumed food and its quantity via searching from the data provided by the USDA Api.
+
  3.2 The application must store this data, and the record moment.
+
  3.3 The user can modify this data later on. (??)
+
  3.4 The user can enter free data providing the required information (nutritional data) (??)
+
  3.5 The user can enter past data.(??)
 
 **4. Entering Activity Information**
  
  4.1 The user can enter his/her activity by selecting from the list provided nutristrategy.com.
+
  4.2 This information must be recorded.
+
  4.3 The user can modify this data later. (??)
+
  4.4 The user can enter free data providing the required information (calories burnt) (??) 
+
  4.5 The user can enter past data. (??)
 
 **5. BMI**
+
  5.1 The application must calculate the BMI according to the data user provided by the following formula (BMI = Mass(kg) / Height(m)<sup>2</sup>)
+
  5.2 The BMI must be updated as the user updates his/her weight information.
 
 **6. Timeline**
+
  6.1 The application must keep a timeline of the data user provided.
+
  6.2 Timeline must contain following information: activities, food.
+
  6.3 Timeline can be viewed daily, weekly or monthly.
+
  6.4 Timeline must be limitless. No retention.
 
 **7. Recommendations**
@@ -89,6 +103,7 @@ The system may be developed using Tomcat/Java or Tornado/Python.
 The app can recommend following
  
  7.1 Starting daily goal. Daily activity and/or food consumption. (??)
+
  7.2 Can warn the user to make activity or consume less (??)
 
 **8. Reports**
