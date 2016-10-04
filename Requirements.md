@@ -96,7 +96,7 @@ The system may be developed using Tomcat/Java or Tornado/Python.
 
  6.3 Timeline can be viewed daily, weekly or monthly.
 
- 6.4 Timeline must be limitless. No retention.
+ 6.4 Timeline must be limitless. No retention. (??)
 
 **7. Recommendations**
 
@@ -108,10 +108,21 @@ The app can recommend following
 
 **8. Reports**
 
+What kind of reports are expected?
+
+Need for backend reports? 
+
 **8. Admin Panel**
 
+It's obvious, the system needs a backend. What features are expected? (eg. Delete user, suspend user, reset user's password?)
 
-### 3.2 System Requirements
+### 3 System Requirements
+Questions to the customer:
+
+How many client users expected?
+
+Are there any SLAs? (eg. Search must not take more than 3 seconds?)
+
 ### 3.3 Interface Requirements
 
 
