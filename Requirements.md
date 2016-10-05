@@ -16,9 +16,9 @@ The project description provided by the customer is in the docs folder. You can 
 ## III. Specific Requirements
 ### a. User Requirements
 
-**1 Registration**
+ **1. Registration**
 
- 1.1 The user must register to the system to use it
+ 1.1. The user must register to the system to use it
 
  1.2 The use must provide the following information to register: Date of birth, gender, height, weight
 
