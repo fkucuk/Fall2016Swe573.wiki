@@ -2,19 +2,19 @@
 
 Document Status: _Initial_
 
-## 1. Introduction
+## I. Introduction
 This document contains system requirements for Fat App. These requirements have been derived from:
-* the project description document provided by the instructor.
-* the interview made with the instructor who acted as the customer
+ * the project description document provided by the instructor.
+ * the interview made with the instructor who acted as the customer
 
- ### 1.1 Scope of the Product
+ ### a. Scope of the Product
 The main purpose of this application is to **track food consumption and physical activities** of an individual in order them to gain insight into their fitness.
 
-## 2. General Description
+## II. General Description
 The project description provided by the customer is in the docs folder. You can view it [here](https://github.com/fkucuk/Fall2016Swe573/blob/master/docs/SWE573_projectdescription.pdf).
 
-## 3. Specific Requirements
-### 3.1 User Requirements
+## III. Specific Requirements
+### a. User Requirements
 
 **1 Registration**
 
@@ -22,7 +22,9 @@ The project description provided by the customer is in the docs folder. You can 
 
  1.2 The use must provide the following information to register: Date of birth, gender, height, weight
 
- 1.3 Goals of the user is optional during registration (desired weight, nutrition etc.) (??)
+ 1.5 Won't we need other information: Name, surname? (??)
+
+ 1.4 Goals of the user is optional during registration (desired weight, nutrition etc.) (??)
 
 
 **2. Updating Weight**
@@ -83,21 +85,20 @@ The app can recommend following
 
 **8. Reports**
 
-What kind of reports are expected?
+What kind of user reports are expected?  (??)
 
-Need for backend reports? 
+Do we need reports for the admin(s)? Number of users, users' demography, etc.  (??) 
 
 **8. Admin Panel**
 
-It's obvious, the system needs a backend. What features are expected? (eg. Delete user, suspend user, reset user's password?)
+In the project details file, nothing about an admin panel is mentioned. Don't we need an admin panel? (eg. Delete user, suspend user, reset user's password?) (??)
 
-### 3 System Requirements
-Questions to the customer:
+### III. System Requirements
 
-How many client users expected?
+How many client users expected? (??)
 
-Are there any SLAs? (eg. Search must not take more than 3 seconds?)
+Are there any SLAs? (eg. Search must not take more than 3 seconds?) (??)
 
-### 3.3 Interface Requirements
+### IV. Interface Requirements
 Mocks are available [here](https://ninjamock.com/s/SQLTF).
 
