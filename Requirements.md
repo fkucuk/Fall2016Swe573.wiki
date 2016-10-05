@@ -16,88 +16,88 @@ The project description provided by the customer is in the docs folder. You can 
 ## III. Specific Requirements
 ### a. User Requirements
 
- **1. Registration**
+  1. Registration
 
- 1.1. The user must register to the system to use it
+    1.1. The user must register to the system to use it
 
- 1.2 The use must provide the following information to register: Date of birth, gender, height, weight
+    1.2 The use must provide the following information to register: Date of birth, gender, height, weight
 
- 1.5 Won't we need other information: Name, surname? (??)
+    1.5 Won't we need other information: Name, surname? (??)
 
- 1.4 Goals of the user is optional during registration (desired weight, nutrition etc.) (??)
+    1.4 Goals of the user is optional during registration (desired weight, nutrition etc.) (??)
 
 
-**2. Updating Weight**
+  2. Updating Weight
 
- 2.1 User can update his/her weight.
+    2.1 User can update his/her weight.
 
- 2.2 The update moment (day | time) must be recorded.
+    2.2 The update moment (day | time) must be recorded.
 
- 2.3 The user can view his/her previous recordings (through timeline).
+    2.3 The user can view his/her previous recordings (through timeline).
 
-**3. Entering Consumed Food Information**
+  3. Entering Consumed Food Information
 
- 3.1 User can enter the consumed food and its quantity via searching from the data provided by the USDA Api.
+    3.1 User can enter the consumed food and its quantity via searching from the data provided by the USDA Api.
 
- 3.2 The application must store this data, and the record moment.
+    3.2 The application must store this data, and the record moment.
 
- 3.3 The user can modify this data later on. (??)
+    3.3 The user can modify this data later on. (??)
 
- 3.4 The user can enter free data providing the required information (nutritional data) (??)
+    3.4 The user can enter free data providing the required information (nutritional data) (??)
 
- 3.5 The user can enter past data.(??)
+    3.5 The user can enter past data.(??)
 
-**4. Entering Activity Information**
+  4. Entering Activity Information
  
- 4.1 The user can enter his/her activity by selecting from the list provided nutristrategy.com.
+    4.1 The user can enter his/her activity by selecting from the list provided nutristrategy.com.
 
- 4.2 This information must be recorded.
+    4.2 This information must be recorded.
 
- 4.3 The user can modify this data later. (??)
+    4.3 The user can modify this data later. (??)
 
- 4.4 The user can enter free data providing the required information (calories burnt) (??) 
+    4.4 The user can enter free data providing the required information (calories burnt) (??) 
 
- 4.5 The user can enter past data. (??)
+    4.5 The user can enter past data. (??)
 
-**5. BMI**
+  5. BMI
 
- 5.1 The application must calculate the BMI according to the data user provided by the following formula (BMI = Mass(kg) / Height(m)<sup>2</sup>)
+    5.1 The application must calculate the BMI according to the data user provided by the following formula (BMI = Mass(kg) / Height(m)<sup>2</sup>)
 
- 5.2 The BMI must be updated as the user updates his/her weight information.
+    5.2 The BMI must be updated as the user updates his/her weight information.
 
-**6. Timeline**
+  6. Timeline
 
- 6.1 The application must keep a timeline of the data user provided.
+    6.1 The application must keep a timeline of the data user provided.
 
- 6.2 Timeline must contain following information: activities, food.
+    6.2 Timeline must contain following information: activities, food.
 
- 6.3 Timeline can be viewed daily, weekly or monthly.
+    6.3 Timeline can be viewed daily, weekly or monthly.
 
- 6.4 Timeline must be limitless. No retention. (??)
+    6.4 Timeline must be limitless. No retention. (??)
 
-**7. Recommendations**
+  7. Recommendations
 
-The app can recommend following
+  The app can recommend following
  
- 7.1 Starting daily goal. Daily activity and/or food consumption. (??)
+    7.1 Starting daily goal. Daily activity and/or food consumption. (??)
 
- 7.2 Can warn the user to make activity or consume less (??)
+    7.2 Can warn the user to make activity or consume less (??)
 
-**8. Reports**
+  8. Reports
 
-What kind of user reports are expected?  (??)
+    8.1 What kind of user reports are expected?  (??)
 
-Do we need reports for the admin(s)? Number of users, users' demography, etc.  (??) 
+    8.2 Do we need reports for the admin(s)? Number of users, users' demography, etc.  (??) 
 
-**8. Admin Panel**
+  9. Admin Panel
 
-In the project details file, nothing about an admin panel is mentioned. Don't we need an admin panel? (eg. Delete user, suspend user, reset user's password?) (??)
+    9.1 In the project details file, nothing about an admin panel is mentioned. Don't we need an admin panel? (eg. Delete user, suspend user, reset user's password?) (??)
 
 ### III. System Requirements
 
-How many client users expected? (??)
+  1. How many client users expected? (??)
 
-Are there any SLAs? (eg. Search must not take more than 3 seconds?) (??)
+  2. Are there any SLAs? (eg. Search must not take more than 3 seconds?) (??)
 
 ### IV. Interface Requirements
 Mocks are available [here](https://ninjamock.com/s/SQLTF).
