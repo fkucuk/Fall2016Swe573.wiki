@@ -11,7 +11,7 @@ This document contains system requirements for Fat App. These requirements have 
 The main purpose of this application is to **track food consumption and physical activities** of an individual in order them to gain insight into their fitness.
 
 ## 2. General Description
-The project description provided by the customer is in the docs folder. You can view it [here](docs/SWE_projectdesctiption.pdf).
+The project description provided by the customer is in the docs folder. You can view it [here](repo/docs/SWE_projectdesctiption.pdf).
 
 ## 3. Specific Requirements
 ### 3.1 User Requirements
