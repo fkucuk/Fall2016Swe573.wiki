@@ -1,6 +1,6 @@
 # FAT App: Requirements Document
 
-Note: The (??) sign means that I have question to the customer about that matter. I've gathered the questions on the page.
+Note: The (??) sign means that I have question to the customer about that matter. I've gathered the questions on the [Interview Questions](Interview-Questions) page.
 
 Document Status: _Initial_
 
