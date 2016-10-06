@@ -1,5 +1,7 @@
 # FAT App: Requirements Document
 
+Note: The (??) sign means that I have question to the customer about that matter. I've gathered the questions on the page.
+
 Document Status: _Initial_
 
 ## I. Introduction
