@@ -1,5 +1,12 @@
 # FAT App: Requirements Document
 
+***
+# WARNING
+This document is outdated. A new version is available here: [Requirements](https://docs.google.com/document/d/1RLsVcV6TKhGbIouMD49orC7QEWzI-If6bF54u8VOQb4/edit?usp=sharing)
+
+***
+
+
 Note: The (??) sign means that I have question to the customer about that matter. I've gathered the questions on the [Interview Questions](Interview-Questions) page.
 
 Document Status: _Initial_
@@ -102,5 +109,5 @@ The project description provided by the customer is in the docs folder. You can 
   2. Are there any SLAs? (eg. Search must not take more than 3 seconds?) (??)
 
 ### IV. Interface Requirements
-Mocks are available [here](https://ninjamock.com/s/SQLTF).
+Mockaps are available [here](https://ninjamock.com/s/SQLTF).
 
